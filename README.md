@@ -6,7 +6,7 @@
 
 ![Language](https://img.shields.io/badge/C%2B%2B-17-00599C?logo=cplusplus&logoColor=white)
 ![Status](https://img.shields.io/badge/status-learning_in_public-blue)
-![Programs](https://img.shields.io/badge/programs-3-green)
+![Programs](https://img.shields.io/badge/programs-4-green)
 
 A growing collection of original C++ practice programs by
 [Yash Dashrath](https://github.com/yashdashrath18), built one concept at a
@@ -20,6 +20,7 @@ warnings on, and shows its expected output.
 | 1 | [Student grade summary](programs/student_grade_summary.cpp) | Classes, vectors, validation, exceptions, formatted output | Beginner |
 | 2 | [Binary search](programs/binary_search.cpp) | Sorted arrays, halving the search range, O(log n) | Beginner |
 | 3 | [Merge sort](programs/merge_sort.cpp) | Divide and conquer, recursion, stable merging, O(n log n) | Beginner |
+| 4 | [Palindrome checker](programs/palindrome_checker.cpp) | Strings, two pointers, character classification | Beginner || 4 | [Palindrome checker](programs/palindrome_checker.cpp) | Strings, two pointers, character classification | Beginner |
 
 ## Quick start
 
@@ -55,10 +56,10 @@ On Windows, run `student_grade_summary.exe` instead of
 
 ## Status and roadmap
 
-**Status: early collection, three verified programs.** Each program was
+**Status: early collection, four verified programs.** Each program was
 compiled with `-Wall -Wextra -pedantic` and its output checked; merge sort
 also runs built-in checks for empty, single, reversed, duplicate and
-negative inputs.
+negative inputs. Palindrome checker also runs built-in checks for empty, punctuation-only, single-character and mixed-case inputs.
 
 Next programs, in planned order:
 
